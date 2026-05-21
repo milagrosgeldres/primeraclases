@@ -5,8 +5,11 @@ que esta a su vez esta conformado por "etiquetas" de apertura y cierre y "conten
 >  [!TIP] en algunos caso encontraremos los elementos uerfanos estos solo estan conformado por una sola "etiqueta"
 
 ## ESTRUTURA DE UN ELEMENTO EN HTML
+
 ![alt text](image.png)
+
 ## ESTRUTURA FUNDAMENTAL DEL DOCUMENTO HTML
+
 - "<!DOCTYPE html>" - declarqamos el tipo de documento , este elemento buerfano indica al navegador que el documento con el se esta trabajando que debera renderizar es "html" ,**siempre debe estar en la rpimera fila**
 - "<html></html>"- elemento raiz envuelve todo el contenido de la pagina HTML , este elemento tiene dos hijos principales 
    -"<head></head>- elemento de configuracion contiene informacion importante sobre el documento como (titulo,enlace css,informacionpara mototes de busqueta, descripion entre otros.)
@@ -14,7 +17,7 @@ que esta a su vez esta conformado por "etiquetas" de apertura y cierre y "conten
 
     -"<body></body>"- sirve como el contenedor principal de todo el contenido visible de un documento HTM
 
-##estrutura de contenido semanticos(secciones principales)
+### estrutura de contenido semanticos(secciones principales)
 
 <header> — Encabezado de la página o sección. Contiene el logo, título del sitio y elementos de identidad visual.
 <nav> — Bloque de navegación. Agrupa los enlaces principales del sitio. Solo se usa para navegación significativa, no para cualquier lista de links.
@@ -28,4 +31,59 @@ que esta a su vez esta conformado por "etiquetas" de apertura y cierre y "conten
 <footer> — Pie de página. Contiene derechos de autor, contacto, políticas y mapa del sitio.
 Esta estructura mejora el SEO, la accesibilidad (lectores de pantalla pueden saltar entre secciones) y la mantenibilidad del código.
 
-###
+## ESTRUTURA  DE TEXTO 
+
+### jerarquia de encabezado 
+
+Los encabezados sirven para organizar y estructurar el contenido de una página web según su nivel de importancia.
+
+ejemplo
+ ```html <!--el html de ejemplo-->
+
+
+### PARRAFOS Y ENFASIS
+
+Los párrafos permiten agregar bloques de texto y las etiquetas de énfasis resaltan información importante.
+
+ejemplo: 
+<p></p>
+<strong></strong>
+<em></em>
+
+### LISTAS
+
+Las listas sirven para organizar información de manera ordenada o desordenada.
+
+ejemplo:
+<ul>
+  <li>Elemento 1</li>
+  <li>Elemento 2</li>
+  <li>Elemento 3</li>
+</ul>
+
+### CITAS Y REFERENCIAS 
+
+Las citas permiten mostrar frases destacadas o referencias de autores.
+
+ejepmlos:
+<blockquote></blockquote>
+<cite></cite>
+
+### CODIGOS Y TEXTOS TECNICOS 
+
+Estas etiquetas se usan para mostrar código fuente o texto técnico.
+
+ejemplos:
+<code></code>
+<pre></pre>
+
+### LINEAS Y SALTOS 
+
+Permiten separar contenido o realizar saltos de línea.
+
+ejemplos:
+<br>
+<hr>
+
+### EJEMPLO PRACTICO QUE CONTENGA TODOS LOS ANTERIOS 
+ en carpetas raiz crearan una carpeta de nombre  ´ EJERCICIO-01´ dentro de la carpeta crearan el archivo "index.html" dentro de este archivo aran el ejemplo practico integrado (que tendras tosas las etiquetas trabajar hasta el momento)
