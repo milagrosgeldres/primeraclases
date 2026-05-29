@@ -38,8 +38,9 @@ Esta estructura mejora el SEO, la accesibilidad (lectores de pantalla pueden sal
 Los encabezados sirven para organizar y estructurar el contenido de una página web según su nivel de importancia.
 
 ejemplo
- ```html <!--el html de ejemplo-->
-
+ ´´´html 
+ !--el html de ejemplo-->
+ ´´´
 
 ### PARRAFOS Y ENFASIS
 
@@ -87,3 +88,22 @@ ejemplos:
 
 ### EJEMPLO PRACTICO QUE CONTENGA TODOS LOS ANTERIOS 
  en carpetas raiz crearan una carpeta de nombre  ´ EJERCICIO-01´ dentro de la carpeta crearan el archivo "index.html" dentro de este archivo aran el ejemplo practico integrado (que tendras tosas las etiquetas trabajar hasta el momento)
+
+# css (cascading style sheet)
+cascada de hojas de estilo, es el documento que nos permite darle estilo a nuestro elemento, posicionar, esacalr, color y transiciones.
+
+## Como aplicar css a nuestro documento html 
+### 1.- En Linea
+esta manera de aplicar css es haciendo uso de sus atributos de un elemento en este caso en especial usando el atributo ´style´
+
+
+´´´html
+<p style="color:pink; size23px">este es el texto </p>
+´´´
+
+> [!TIP] En lo casos de los embebidos y archivos etremos hay que entender sobre selectores: son manera como yo identifico un elemento dentro de un docuento html, selector por etiqueda , id y clases, en el diseño web se recomienda solo selectores de tipo de clases,
+
+### 2.- Embebidos
+este tipo de aplicar estilo nos permite hacer uso de la etiquetas stye para  poder estilar nuestro elemento, por convencioesta etiqueta al sr configurado se debe usa en el ´heard´
+
+### 3.- Archivos Extremos 
